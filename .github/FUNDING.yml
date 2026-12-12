@@ -1,0 +1,11 @@
+# Sponsor buttons - shows on the repo sidebar via the "Sponsor this project" button.
+# Each platform only appears if the username/account exists there.
+# Join GitHub Sponsors first (requires Stripe payout setup): https://github.com/sponsors/accounts
+github: flawsom
+ko-fi: flawsom
+buy_me_a_coffee: flawsom
+# patreon: flawsom          # uncomment after creating patreon.com/flawsom
+# open_collective: flawsom  # uncomment after creating opencollective.com/flawsom
+# liberapay: flawsom        # uncomment after creating liberapay.com/flawsom
+# issuehunt: flawsom        # uncomment after creating issuehunt.io/u/flawsom
+custom: ["https://razorpay.me/@unifies"]  # UPI/India-friendly (Razorpay)
